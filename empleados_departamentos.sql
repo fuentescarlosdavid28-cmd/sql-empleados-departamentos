@@ -48,3 +48,15 @@ INSERT INTO Departamentos (DeptID, NombreDepto, Ubicacion) VALUES
 (8, 'Jurídica', 'Popayán'),
 (9, 'Atención al Cliente', 'Neiva'),
 (10, 'Abastecimiento', 'Tunja');
+
+INSERT INTO Empleados (EmptID, Nombre, Apellido, Edad, Salario, DeptID) VALUES
+(1, 'Santiago', 'Ramirez', 30, 3900000, 1),
+(2, 'Isabella', 'Torres', 27, 3100000, 2),
+(3, 'Sebastian', 'Vargas', 33, 4500000, 3),
+(4, 'Mariana', 'Salazar', 22, 2400000, 4),
+(5, 'Felipe', 'Moreno', 45, 6800000, 5),
+(6, 'Daniela', 'Cardenas', 29, 3300000, 6),
+(7, 'Nicolas', 'Guerrero', 36, 5200000, 7),
+(8, 'Paula', 'Jimenez', 25, 2950000, 8),
+(9, 'Alejandro', 'Suarez', 39, 5700000, 9),
+(10, 'Gabriela', 'Navarro', 31, 2800000, 10);
