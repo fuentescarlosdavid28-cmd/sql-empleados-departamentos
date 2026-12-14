@@ -36,3 +36,15 @@ CREATE TABLE IF NOT EXISTS Empleados (
 );
 
 CREATE INDEX idx_apellido_empleado ON Empleados (Apellido);
+
+INSERT INTO Departamentos (DeptID, NombreDepto, Ubicacion) VALUES
+(1, 'Desarrollo', 'Bogotá'),
+(2, 'Talento Humano', 'Medellín'),
+(3, 'Contabilidad', 'Cali'),
+(4, 'Producción', 'Bucaramanga'),
+(5, 'Comercial', 'Santa Marta'),
+(6, 'Publicidad', 'Ibagué'),
+(7, 'Distribución', 'Villavicencio'),
+(8, 'Jurídica', 'Popayán'),
+(9, 'Atención al Cliente', 'Neiva'),
+(10, 'Abastecimiento', 'Tunja');
