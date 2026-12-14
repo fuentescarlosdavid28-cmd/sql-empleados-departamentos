@@ -60,3 +60,9 @@ INSERT INTO Empleados (EmptID, Nombre, Apellido, Edad, Salario, DeptID) VALUES
 (8, 'Paula', 'Jimenez', 25, 2950000, 8),
 (9, 'Alejandro', 'Suarez', 39, 5700000, 9),
 (10, 'Gabriela', 'Navarro', 31, 2800000, 10);
+
+SELECT * FROM Empleados WHERE Apellido = 'Vargas';
+
+SELECT * FROM Empleados WHERE Edad BETWEEN 25 AND 35;
+
+SELECT * FROM Empleados WHERE Edad > 30 AND Salario > 3000000;
