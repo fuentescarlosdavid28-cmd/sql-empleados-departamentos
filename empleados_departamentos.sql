@@ -14,3 +14,25 @@ CREATE TABLE IF NOT EXISTS Departamentos (
   CONSTRAINT chk_nombre_depto_no_vacio CHECK (CHAR_LENGTH(TRIM(NombreDepto)) > 0),
   CONSTRAINT chk_ubicacion_no_vacia CHECK (CHAR_LENGTH(TRIM(Ubicacion)) > 0)
 );
+
+CREATE TABLE IF NOT EXISTS Empleados (
+  EmptID INT NOT NULL,
+  Nombre VARCHAR(50) NOT NULL,
+  Apellido VARCHAR(50) NOT NULL,
+  Edad INT NOT NULL,
+  Salario DECIMAL(10,2) NOT NULL DEFAULT 1423500,
+  DeptID INT NOT NULL,
+  CONSTRAINT pk_empleados PRIMARY KEY (EmptID),
+  CONSTRAINT chk_emptid_positivo CHECK (EmptID > 0),
+  CONSTRAINT chk_edad CHECK (Edad BETWEEN 18 AND 70),
+  CONSTRAINT chk_salario CHECK (Salario > 0),
+  CONSTRAINT chk_nombre_no_vacio CHECK (CHAR_LENGTH(TRIM(Nombre)) > 0),
+  CONSTRAINT chk_apellido_no_vacio CHECK (CHAR_LENGTH(TRIM(Apellido)) > 0),
+  CONSTRAINT uq_empleado_nombre_apellido UNIQUE (Nombre, Apellido),
+  CONSTRAINT fk_empleados_departamentos FOREIGN KEY (DeptID)
+    REFERENCES Departamentos(DeptID)
+    ON UPDATE CASCADE
+    ON DELETE RESTRICT
+);
+
+CREATE INDEX idx_apellido_empleado ON Empleados (Apellido);
